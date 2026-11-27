@@ -30,4 +30,4 @@ Results are saved to `results.csv`.
 ## Files
 - `workload.py` – the program
 - `results.csv` – my measured results
-- `screenshots/` – terminal output screenshots
+- `screenshots/` – Fig01.png to Fig14.png, the evidence screenshots (personal details hidden)
